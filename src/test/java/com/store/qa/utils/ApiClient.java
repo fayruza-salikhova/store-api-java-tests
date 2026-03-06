@@ -1,5 +1,7 @@
 package com.store.qa.utils;
 
+import com.store.qa.models.Product;
+import com.store.qa.specs.ResponseSpecs;
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
 
@@ -26,6 +28,17 @@ public class ApiClient {
                 .header("Accept", "application/json")
                 .when()
                 .get("/products/" + id)
+                .then()
+                .extract()
+                .response();
+    }
+
+    public static Response createProduct(Product product) {
+        return given()
+                .header("Content-Type", "application/json")
+                .body(product)
+                .when()
+                .post("/products")
                 .then()
                 .extract()
                 .response();

@@ -18,6 +18,7 @@
         <assertj.version>3.24.2</assertj.version>
         <jackson.version>2.16.2</jackson.version>
         <allure.version>2.32.0</allure.version>
+        <schema.version>5.4.0</schema.version>
     </properties>
 
     <dependencies>
@@ -77,6 +78,13 @@
             <groupId>io.qameta.allure</groupId>
             <artifactId>allure-java-commons</artifactId>
             <version>${allure.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>io.rest-assured</groupId>
+            <artifactId>json-schema-validator</artifactId>
+            <version>${schema.version}</version>
             <scope>test</scope>
         </dependency>
 

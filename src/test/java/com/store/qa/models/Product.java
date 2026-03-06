@@ -9,6 +9,7 @@ public class Product {
     private String description;
     private String category;
     private String image;
+    private Rating rating;
 
     public Product() {}
 
@@ -30,4 +31,7 @@ public class Product {
 
     public String getImage() { return image; }
     public void setImage(String image) { this.image = image; }
+
+    public Rating getRating() { return rating; }
+    public void setRating(Rating rating) { this.rating = rating; }
 }
